@@ -1,4 +1,4 @@
-# Project Name
+# clinical accesses medicine reminder
 
 Live Website: https://visha00.vercel.app
 
