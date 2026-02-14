@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nurse Login | Medicine Reminder</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body class="page-bg">
+  <main class="auth-shell">
+    <section class="card auth-card">
+      <p class="kicker">Clinical Access</p>
+      <h1>Medicine Reminder</h1>
+      <p class="muted">Secure nurse sign in</p>
+
+      <form id="loginForm" class="stack">
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" autocomplete="username" required>
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+
+        <button class="btn primary" type="submit">Login</button>
+      </form>
+
+      <p id="loginError" class="error-text" role="alert"></p>
+      <p class="hint">Demo logins: <code>nurse1 / 1234</code> or <code>nurse2 / 5678</code>. For notifications, open from <code>http://localhost:5001</code>.</p>
+    </section>
+  </main>
+</body>
+</html>

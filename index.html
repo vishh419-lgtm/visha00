@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Medicine Schedule</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body class="page-bg">
+  <main class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="kicker">Clinical Workflow</p>
+        <h1>Medication Schedule Entry</h1>
+        <p class="muted">Signed in as <strong data-nurse-name></strong></p>
+      </div>
+      <div class="top-actions">
+        <button id="enableNotificationsBtn" class="btn secondary" type="button">Enable Notifications</button>
+        <a class="btn secondary" href="status.html">Status Board</a>
+        <button id="logoutBtn" class="btn danger" type="button">Logout</button>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>Alert Delivery Settings</h2>
+      <form id="alertSettingsForm" class="grid-form">
+        <label for="smsNumberInput">Mobile Number (with country code)</label>
+        <input id="smsNumberInput" name="smsNumberInput" type="tel" placeholder="+15551234567">
+
+        <label class="checkbox-row" for="smsEnabledInput">
+          <input id="smsEnabledInput" name="smsEnabledInput" type="checkbox">
+          Send SMS reminders to this mobile number
+        </label>
+
+        <button class="btn secondary" type="submit">Save Alert Settings</button>
+        <p id="smsSettingsMessage" class="message"></p>
+      </form>
+      <p class="hint">SMS delivery needs the local SMS server running with Twilio credentials.</p>
+    </section>
+
+    <section class="card">
+      <form id="addMedicineForm" class="grid-form">
+        <label for="roomNumber">Room Number</label>
+        <input id="roomNumber" name="roomNumber" type="text" placeholder="e.g. 101A" required>
+
+        <label for="patientName">Patient Name</label>
+        <input id="patientName" name="patientName" type="text" placeholder="e.g. John Smith" required>
+
+        <label for="medicineName">Medicine / Tablet</label>
+        <input id="medicineName" name="medicineName" type="text" placeholder="e.g. Paracetamol 500mg" required>
+
+        <label for="doseTime">Medicine Time</label>
+        <input id="doseTime" name="doseTime" type="time" required>
+
+        <button class="btn primary full-width" type="submit">Add Schedule</button>
+      </form>
+      <p id="formMessage" class="message"></p>
+    </section>
+
+    <section class="card">
+      <h2>Recently Added Schedules</h2>
+      <div id="recentList" class="list"></div>
+    </section>
+  </main>
+</body>
+</html>
